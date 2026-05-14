@@ -3,7 +3,7 @@ from tkinter import ttk, simpledialog
 import random
 
 # ─── PALETA ─────────────────────────────────────────────────────────────────
-BG     = "#0a0a12"
+BG     = "#2424d0"
 PANEL  = "#0f0f1e"
 BORDER = "#1a1a3a"
 CYAN   = "#00e5ff"
