@@ -7,11 +7,11 @@ BG     = "#0a0a12"
 PANEL  = "#0f0f1e"
 BORDER = "#1a1a3a"
 CYAN   = "#00e5ff"
-ROJO   = "#ff2255"
+ROJO   = "#ff003c"
 VERDE  = "#00ff88"
 AMARILLO = "#ffcc00"
 MORADO = "#bb86fc"
-BLANCO = "#e0e0ff"
+BLANCO = "#ff00a2"
 
 MAX_MEM = 5
 T_BLOQUEADO = 9
@@ -54,7 +54,7 @@ class Proceso:
                 if self.op2 == 0: return "ERROR"
                 return self.op1 % self.op2
         except:
-            return "ERROR"
+            return "error"
 
     def operacion_str(self):
         return f"{self.op1} {self.operador} {self.op2}"
